@@ -2,7 +2,7 @@
 
 int main()
 {
-    printf("\nHello\n");
+    printf("\nHello Soumi\n");
 
 	return 0;
 }	
